@@ -1,0 +1,29 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:padding="24dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal">
+        <TextView android:text="AsUp" android:textColor="@color/orange" android:textStyle="bold"
+            android:textSize="34sp" android:layout_marginTop="60dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:text="Поиск ресторанов и кафе" android:textSize="16sp" android:textColor="@color/gray"
+            android:layout_marginBottom="30dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/emailEt" android:hint="Email" android:inputType="textEmailAddress"
+            android:background="@drawable/bg_input" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/passwordEt" android:hint="Пароль" android:inputType="textPassword"
+            android:background="@drawable/bg_input" android:layout_marginTop="12dp"
+            android:layout_width="match_parent" android:layout_height="52dp"/>
+        <RadioGroup android:id="@+id/roleGroup" android:orientation="horizontal"
+            android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/userRb" android:text="Пользователь" android:checked="true"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/adminRb" android:text="Администратор"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+        <Button android:id="@+id/loginBtn" android:text="Войти" android:textColor="@color/white"
+            android:background="@drawable/bg_round_orange" android:layout_marginTop="20dp"
+            android:layout_width="match_parent" android:layout_height="52dp"/>
+        <TextView android:id="@+id/registerTv" android:text="Создать аккаунт" android:textColor="@color/orange"
+            android:padding="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>

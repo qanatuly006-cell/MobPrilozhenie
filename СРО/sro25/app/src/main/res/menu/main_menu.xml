@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_new_game"
+        android:title="Новая игра"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_difficulty_easy"
+        android:title="Легко (1-10)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_difficulty_medium"
+        android:title="Средне (1-50)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_difficulty_hard"
+        android:title="Сложно (1-100)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_item_extra1"
+        android:title="Пункт 5"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_item_extra2"
+        android:title="Пункт 6"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_item_extra3"
+        android:title="Пункт 7"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_exit"
+        android:title="Выход"
+        app:showAsAction="never" />
+</menu>

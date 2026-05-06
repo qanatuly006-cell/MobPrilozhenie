@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450763192529",
+    "project_id": "asup-b1029",
+    "storage_bucket": "asup-b1029.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450763192529:android:fef57c225a9c2855b86df0",
+        "android_client_info": {
+          "package_name": "com.example.asup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxS2hsh8qlFe7XibO3YZMLGpg5k_toQ8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

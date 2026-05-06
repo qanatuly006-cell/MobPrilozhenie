@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <ImageButton
+        android:id="@+id/bCamera"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_margin="10dp"
+        android:scaleType="centerInside"
+        android:src="@android:drawable/ic_menu_camera"
+        android:contentDescription="Camera" />
+
+    <ImageButton
+        android:id="@+id/bGallery"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_margin="10dp"
+        android:scaleType="centerInside"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:contentDescription="Gallery" />
+
+    <ImageButton
+        android:id="@+id/bMusic"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_margin="10dp"
+        android:scaleType="centerInside"
+        android:src="@android:drawable/ic_lock_silent_mode_off"
+        android:contentDescription="Media" />
+
+</LinearLayout>

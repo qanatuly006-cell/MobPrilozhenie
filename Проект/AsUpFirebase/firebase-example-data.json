@@ -1,0 +1,46 @@
+{
+  "users": {
+    "ADMIN_UID_HERE": {
+      "id": "ADMIN_UID_HERE",
+      "name": "Admin",
+      "email": "admin@asup.kz",
+      "role": "admin"
+    }
+  },
+  "restaurants": {
+    "r1": {
+      "id": "r1",
+      "name": "Ресторан Белый Кролик",
+      "description": "Изысканная современная русская кухня с панорамным видом",
+      "photoUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "address": "Смоленская площадь, 3",
+      "phone": "+7 (495) 123-45-67",
+      "cuisine": "Современная русская",
+      "menu": "Салаты, стейки, десерты, напитки",
+      "hours": "12:00 - 00:00",
+      "priceRange": "₽₽₽₽",
+      "tags": "Панорамный вид, Винная карта, Бар",
+      "city": "Москва",
+      "status": "active",
+      "rating": 4.8,
+      "reviewsCount": 324
+    },
+    "r2": {
+      "id": "r2",
+      "name": "Арман",
+      "description": "Традиционная казахская кухня с современным подходом",
+      "photoUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+      "address": "ул. Абая 150, Алматы",
+      "phone": "+7 (727) 123-45-67",
+      "cuisine": "Казахская",
+      "menu": "Бешбармак, куырдак, баурсаки, чай",
+      "hours": "10:00 - 23:00",
+      "priceRange": "3000-5000 ₸",
+      "tags": "Казахская, Семейный",
+      "city": "Алматы",
+      "status": "active",
+      "rating": 4.7,
+      "reviewsCount": 128
+    }
+  }
+}

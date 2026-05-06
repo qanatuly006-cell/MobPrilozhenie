@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">sro4</string>
+    <string name="name_hint">Имя</string>
+    <string name="group_label">Группа:</string>
+    <string name="age_label">Возраст: </string>
+    <string name="birth_date_hint">Дата рождения</string>
+    <string name="save_button">Сохранить</string>
+    <string name="load_button">Восстановить</string>
+
+    <string-array name="groups_array">
+        <item>ИТ-11</item>
+        <item>ИТ-12</item>
+        <item>ИТ-21</item>
+        <item>ИТ-22</item>
+    </string-array>
+</resources>

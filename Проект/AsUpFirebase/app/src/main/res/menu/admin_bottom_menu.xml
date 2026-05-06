@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_admin_home" android:title="Главная" android:icon="@drawable/ic_home"/>
+    <item android:id="@+id/nav_admin_rest" android:title="Рестораны" android:icon="@drawable/ic_restaurant"/>
+    <item android:id="@+id/nav_admin_users" android:title="Пользователи" android:icon="@drawable/ic_people"/>
+    <item android:id="@+id/nav_admin_reviews" android:title="Отзывы" android:icon="@drawable/ic_star"/>
+</menu>

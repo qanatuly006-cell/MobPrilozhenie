@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_main"
+        android:title="Main Activity" />
+    <item
+        android:id="@+id/menu_two"
+        android:title="Activity Two" />
+    <item
+        android:id="@+id/menu_three"
+        android:title="Activity Three" />
+    <item
+        android:id="@+id/menu_four"
+        android:title="Activity Four" />
+    <item
+        android:id="@+id/menu_five"
+        android:title="Activity Five" />
+    <item
+        android:id="@+id/menu_six"
+        android:title="Activity Six" />
+</menu>

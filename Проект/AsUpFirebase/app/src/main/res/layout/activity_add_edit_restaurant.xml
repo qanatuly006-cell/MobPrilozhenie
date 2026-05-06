@@ -1,0 +1,27 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg" android:padding="20dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/titleTv" android:text="Добавить ресторан" android:textSize="24sp" android:textStyle="bold"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/nameEt" android:hint="Название" android:background="@drawable/bg_input" android:layout_marginTop="14dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/descEt" android:hint="Описание" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/photoEt" android:hint="URL фото" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/addressEt" android:hint="Адрес" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/phoneEt" android:hint="Телефон" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/cuisineEt" android:hint="Кухня" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/menuEt" android:hint="Меню" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/hoursEt" android:hint="Время работы" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/priceEt" android:hint="Ценовой диапазон" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <EditText android:id="@+id/cityEt" android:hint="Город" android:background="@drawable/bg_input" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <Button android:id="@+id/saveBtn" android:text="Сохранить" android:textColor="@color/white" android:background="@drawable/bg_round_orange"
+            android:layout_marginTop="20dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+        <Button
+            android:id="@+id/deleteBtn"
+            android:text="Удалить ресторан"
+            android:textColor="@color/white"
+            android:background="#D32F2F"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"/>
+    </LinearLayout>
+</ScrollView>
